@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PredictHeight - Height Prediction Made Simple</title>
+    <meta
+      name="description"
+      content="PredictHeight estimates adult height using simple inputs. Private by design, fast, and easy to use."
+    />
+    <meta
+      name="keywords"
+      content="height prediction, predict height, adult height, growth estimate, calculator, mobile app"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PredictHeight - Height Prediction Made Simple" />
+    <meta
+      property="og:description"
+      content="PredictHeight estimates adult height using simple inputs. Private by design, fast, and easy to use."
+    />
+    <meta property="og:image" content="images/icon.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="PredictHeight - Height Prediction Made Simple" />
+    <meta
+      property="twitter:description"
+      content="PredictHeight estimates adult height using simple inputs. Private by design, fast, and easy to use."
+    />
+    <meta property="twitter:image" content="images/icon.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/icon.png" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "PredictHeight",
+        "description": "PredictHeight estimates adult height using simple inputs. Private by design, fast, and easy to use.",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "iOS, Android",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <a class="nav-logo" href="index.html" aria-label="PredictHeight home">
+          <img src="images/icon.png" alt="PredictHeight" class="logo" />
+          <span class="logo-text">PredictHeight</span>
+        </a>
+
+        <div class="nav-menu" id="navMenu">
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#screenshots" class="nav-link">Screenshots</a>
+          <a href="#download" class="nav-link nav-cta">Get the App</a>
+        </div>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-icon">
+            <img src="images/icon.png" alt="PredictHeight app icon" class="app-icon" />
+          </div>
+
+          <h1 class="hero-title">
+            Predict Adult Height<br />
+            <span class="gradient-text">In Seconds</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            PredictHeight gives a quick, easy-to-understand estimate using simple inputs.
+            Built with a privacy-first mindset.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#download" class="btn btn-primary">Get PredictHeight</a>
+            <a href="#features" class="btn btn-secondary">See how it works</a>
+          </div>
+
+          <div class="hero-badges" aria-label="Highlights">
+            <div class="badge">Private by design</div>
+            <div class="badge">Fast & lightweight</div>
+            <div class="badge">Clear results</div>
+          </div>
+        </div>
+
+        <div class="hero-media" aria-label="App screenshots carousel">
+          <div class="phone-frame">
+            <img
+              src="images/01.png"
+              alt="PredictHeight screenshot 1"
+              class="hero-screenshot"
+              id="heroScreenshot"
+              loading="eager"
+              decoding="async"
+            />
+          </div>
+          <div class="carousel-dots" id="carouselDots" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-header">
+          <h2>Everything you need for a<br /><span class="gradient-text">quick estimate</span></h2>
+          <p>
+            Designed to feel calm, modern, and focused — the same aesthetic as the icon:
+            deep navy + neon blue glow.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Instant results</h3>
+            <p>Enter a few details and get an estimate right away — no clutter.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🧠</div>
+            <h3>Simple inputs</h3>
+            <p>Clear fields, clean units, and a result that’s easy to interpret.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3>Privacy-first</h3>
+            <p>Your inputs stay on your device unless you choose to share them.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📈</div>
+            <h3>Helpful context</h3>
+            <p>See results with context and guidance — not just a single number.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <h3>Designed for clarity</h3>
+            <p>Great typography, strong contrast, and an approachable flow.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🧊</div>
+            <h3>Calm neon style</h3>
+            <p>Dark UI with subtle glow accents inspired directly by the app icon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section class="screenshots" id="screenshots">
+      <div class="container">
+        <div class="section-header">
+          <h2>See PredictHeight<br /><span class="gradient-text">in action</span></h2>
+          <p>Swipe through the core screens — simple, clean, and focused.</p>
+        </div>
+
+        <div class="screenshots-grid">
+          <figure class="screenshot">
+            <img src="images/01.png" alt="PredictHeight screenshot 1" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="screenshot">
+            <img src="images/02.png" alt="PredictHeight screenshot 2" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="screenshot">
+            <img src="images/03.png" alt="PredictHeight screenshot 3" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="screenshot">
+            <img src="images/04.png" alt="PredictHeight screenshot 4" loading="lazy" decoding="async" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="download" id="download">
+      <div class="container">
+        <div class="download-card">
+          <h2>Get PredictHeight</h2>
+          <p>
+            Add your App Store / Google Play links when ready.
+          </p>
+
+          <div class="download-buttons">
+            <a
+              class="store-pill"
+              href="https://apps.apple.com/app/id6761142076"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Download PredictHeight on the App Store"
+            >
+              <span class="store-pill-label">Download on the</span>
+              <span class="store-pill-name">App Store</span>
+            </a>
+            <a class="store-pill" href="#" aria-disabled="true">
+              <span class="store-pill-label">Get it on</span>
+              <span class="store-pill-name">Google Play</span>
+            </a>
+          </div>
+
+          <p class="download-footnote">
+            Note: PredictHeight provides estimates for informational purposes only and is not medical advice.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-tagline">
+            <p>Clear estimates. Calm design.</p>
+          </div>
+
+          <div class="footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <span class="separator">•</span>
+            <a href="terms.html">Terms of Service</a>
+            <span class="separator">•</span>
+            <span>© <span id="year"></span> PredictHeight</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
+
